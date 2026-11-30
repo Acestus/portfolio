@@ -1,5 +1,5 @@
 ---
-title: "OpenClaw Field Guide: A Media Server and Some ClickOps"
+title: "OpenClaw Field Notes for December"
 date: 2026-11-30
 draft: false
 tags: ["openclaw", "automation", "jellyfin", "field-report"]
@@ -31,5 +31,7 @@ sequenceDiagram
   O->>O: Check with acceptance tests
   O-->>U: Report what happened
 ```
+
+I also tried my hand at making [a short AI video](https://stvideosprdscus001.z21.web.core.windows.net/videos/happiest02.mp4) to see how well it works for explaining topics.
 
 So that’s kind of what I’ve been doing with OpenClaw lately. I updated my CLI to .NET 11, and I’m adding all these tools and features to it and keeping it all in GitHub. It’s working out great.
