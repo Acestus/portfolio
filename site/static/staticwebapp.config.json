@@ -44,6 +44,11 @@
       "statusCode": 301
     },
     {
+      "route": "/articles/openclaw-field-guide-media-and-clickops/",
+      "redirect": "/articles/openclaw-field-notes-december/",
+      "statusCode": 301
+    },
+    {
       "route": "/cloud/june-openclaw-field-report/",
       "redirect": "/articles/june-openclaw-field-report/",
       "statusCode": 301
