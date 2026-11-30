@@ -35,3 +35,7 @@ flowchart TD
 ## Video walkthrough
 
 {{< video-link "happiest-at-work" >}}
+
+## The feedback loop in 18 seconds
+
+{{< video-link "happiest02" >}}
