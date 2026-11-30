@@ -32,6 +32,8 @@ sequenceDiagram
   O-->>U: Report what happened
 ```
 
-I also tried my hand at making [a short AI video](https://stvideosprdscus001.z21.web.core.windows.net/videos/happiest02.mp4) to see how well it works for explaining topics.
+I also tried my hand at making a short AI video to see how well it works for explaining topics.
+
+{{< video-link "happiest02" >}}
 
 So that’s kind of what I’ve been doing with OpenClaw lately. I updated my CLI to .NET 11, and I’m adding all these tools and features to it and keeping it all in GitHub. It’s working out great.
